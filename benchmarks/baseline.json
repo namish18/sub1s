@@ -1,0 +1,152 @@
+[
+  {
+    "timestamp": "2026-12-18T14:08:48.824Z",
+    "command": "click the search bar",
+    "rawText": "CLICK 870 850",
+    "parsedCommands": [
+      {
+        "type": "CLICK",
+        "x": 870,
+        "y": 850
+      }
+    ],
+    "dryRun": true,
+    "screen": {
+      "width": 1920,
+      "height": 1200,
+      "scaleFactor": 1.25
+    },
+    "metrics": {
+      "captureMs": 89.84,
+      "encodeMs": 61.03,
+      "llmMs": 10922.42,
+      "executeMs": 6.3,
+      "totalMs": 11088.73
+    }
+  },
+  {
+    "timestamp": "2026-12-18T14:10:28.082Z",
+    "command": "click the search bar",
+    "rawText": "CLICK 890 850",
+    "parsedCommands": [
+      {
+        "type": "CLICK",
+        "x": 890,
+        "y": 850
+      }
+    ],
+    "dryRun": false,
+    "screen": {
+      "width": 1920,
+      "height": 1200,
+      "scaleFactor": 1.25
+    },
+    "metrics": {
+      "captureMs": 74.43,
+      "encodeMs": 43.78,
+      "llmMs": 14213.25,
+      "executeMs": 521.83,
+      "totalMs": 14861.01
+    }
+  },
+  {
+    "timestamp": "2026-12-18T14:10:56.875Z",
+    "command": "click the minimize icon",
+    "rawText": "CLICK 956 22",
+    "parsedCommands": [
+      {
+        "type": "CLICK",
+        "x": 956,
+        "y": 22
+      }
+    ],
+    "dryRun": false,
+    "screen": {
+      "width": 1920,
+      "height": 1200,
+      "scaleFactor": 1.25
+    },
+    "metrics": {
+      "captureMs": 62.84,
+      "encodeMs": 41.61,
+      "llmMs": 7517.88,
+      "executeMs": 764.73,
+      "totalMs": 8391.08
+    }
+  },
+  {
+    "timestamp": "2026-12-18T14:11:52.902Z",
+    "command": "go to llm.ts",
+    "rawText": "CLICK 484 57",
+    "parsedCommands": [
+      {
+        "type": "CLICK",
+        "x": 484,
+        "y": 57
+      }
+    ],
+    "dryRun": false,
+    "screen": {
+      "width": 1920,
+      "height": 1200,
+      "scaleFactor": 1.25
+    },
+    "metrics": {
+      "captureMs": 72.84,
+      "encodeMs": 93.14,
+      "llmMs": 2572.24,
+      "executeMs": 749.21,
+      "totalMs": 3490.83
+    }
+  },
+  {
+    "timestamp": "2026-12-18T14:12:29.195Z",
+    "command": "click on llm.ts",
+    "rawText": "CLICK 85 242",
+    "parsedCommands": [
+      {
+        "type": "CLICK",
+        "x": 85,
+        "y": 242
+      }
+    ],
+    "dryRun": false,
+    "screen": {
+      "width": 1920,
+      "height": 1200,
+      "scaleFactor": 1.25
+    },
+    "metrics": {
+      "captureMs": 69.28,
+      "encodeMs": 49.15,
+      "llmMs": 7115.13,
+      "executeMs": 512.8,
+      "totalMs": 7749.18
+    }
+  },
+  {
+    "timestamp": "2026-12-18T14:13:26.638Z",
+    "command": "click on baseline.ts",
+    "rawText": "CLICK 85 177",
+    "parsedCommands": [
+      {
+        "type": "CLICK",
+        "x": 85,
+        "y": 177
+      }
+    ],
+    "dryRun": false,
+    "screen": {
+      "width": 1920,
+      "height": 1200,
+      "scaleFactor": 1.25
+    },
+    "metrics": {
+      "captureMs": 79.04,
+      "encodeMs": 71.45,
+      "llmMs": 14473.35,
+      "executeMs": 642.48,
+      "totalMs": 15269.57
+    }
+  }
+]
